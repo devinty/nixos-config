@@ -4,7 +4,7 @@
   imports =
     [
     ./hardware-configuration.nix
-      ./system/packages/main.nix
+        ./system/main.nix
     ];
 
   boot.loader.limine = {
@@ -17,6 +17,8 @@
       path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
                     '';
   };
+
+  nixpkgs.config.allowUnfree = true;
 
   boot.loader.efi.canTouchEfiVariables = true;
 

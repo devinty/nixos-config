@@ -7,5 +7,6 @@
     curl
     efibootmgr
     brightnessctl
+    tree
   ];
 }

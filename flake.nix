@@ -4,7 +4,6 @@
 
     nix-flatpak = { 
       url = "github:gmodena/nix-flatpak/?ref=latest";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     home-manager = {
