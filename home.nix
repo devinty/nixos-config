@@ -4,7 +4,7 @@
     home.username = "yuta";
     home.homeDirectory = "/home/yuta";
     home.stateVersion = "26.11";
-    import = [
+    imports = [
     ./home/packages/main.nix
     ];
   }

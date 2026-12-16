@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  import = [
+  imports = [
     ./dev.nix
     ./applications.nix
     ./utilities.nix

@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-    import = [
+    imports = [
       ./core.nix
     ];
   }
