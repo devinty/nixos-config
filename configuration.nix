@@ -4,7 +4,7 @@
   imports =
     [
     ./hardware-configuration.nix
-      ./system/packages/packages.nix
+      ./system/packages/main.nix
     ];
 
   boot.loader.limine = {
