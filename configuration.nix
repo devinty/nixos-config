@@ -3,23 +3,23 @@
 {
   imports =
     [
-      ./hardware-configuration.nix
-      ./system/packages.nix
+    ./hardware-configuration.nix
+      ./system/packages/packages.nix
     ];
 
   boot.loader.limine = {
-  	enable = true;
-	efiSupport = true;
-	maxGenerations = 5;
-	extraConfig = ''
-	/Windows
-    		protocol: efi
-    		path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
-	'';
+    enable = true;
+    efiSupport = true;
+    maxGenerations = 5;
+    extraConfig = ''
+      /Windows
+      protocol: efi
+      path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
+                    '';
   };
 
   boot.loader.efi.canTouchEfiVariables = true;
-  
+
   networking.hostName = "victus";
 
   networking.networkmanager.enable = true;
@@ -53,29 +53,28 @@
     isNormalUser = true;
     extraGroups = [ "wheel" ];
     packages = with pkgs; [
-      tree
     ];
   };
 
   programs.firefox.enable = true;
 
-  
+
   fonts.packages = with pkgs; [
-  	jetbrains-mono
-	cascadia-code
+    jetbrains-mono
+      cascadia-code
   ];
 
-    programs.fish = {
-      enable = true;
-      interactiveShellInit = ''
-        set fish_greeting
-	starship init fish | source
-	zoxide init fish | source
-	alias nrs 'sudo nixos-rebuild switch --flake ~/nixos-config#victus'
-        alias ls 'eza --icons always'
-	cd
+  programs.fish = {
+    enable = true;
+    interactiveShellInit = ''
+      set fish_greeting
+      starship init fish | source
+      zoxide init fish | source
+      alias nrs 'sudo nixos-rebuild switch --flake ~/nixos-config#victus'
+      alias ls 'eza --icons always'
+      cd
       '';
-    };
+  };
 
   users.defaultUserShell = pkgs.fish;
 
@@ -91,10 +90,10 @@
   services.flatpak.enable = true;
 
   services.flatpak.packages = [
-    {
-    	appId = "app.zen_browser.zen";
-    	origin = "flathub";
-    }
+  {
+    appId = "app.zen_browser.zen";
+    origin = "flathub";
+  }
   ];
 
   system.stateVersion = "26.11";
