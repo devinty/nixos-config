@@ -1,0 +1,40 @@
+# Nix
+result
+result-*
+
+# Private configurations
+private/
+secrets/
+**/gh/
+**/mozilla/
+**/session/
+**/dconf/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.token
+**/hosts.yml
+**/credentials*
+**/secrets.nix
+
+# Fish personal state
+**/fish_variables
+**/fish_history
+
+# Application state
+**/cache/
+**/__pycache__/
+**/.venv/
+**/node_modules/
+
+# Temporary files
+*.bak
+*.swp
+*.tmp
+
+# Editor settings
+.vscode/
+.idea/
