@@ -251,4 +251,3 @@ else
     printf "\n"
     choose "y" "Do you want to delete these? [Y/n]: "
 fi
-

@@ -38,11 +38,5 @@
 
     # Optionally, you may need to select the appropriate driver version for your specific GPU.
     package = config.boot.kernelPackages.nvidiaPackages.stable;
-
-    prime = {
-    	nvidiaBusId = "PCI:1:0:0";
-	amdgpuBusId = "PCI:6:0:0";
-    };
   };
 }
-

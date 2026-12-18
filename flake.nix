@@ -19,13 +19,13 @@
       specialArgs = { inherit inputs; };
       modules = [
         nix-flatpak.nixosModules.nix-flatpak
-          ./configuration.nix
+          ./hosts/victus
           home-manager.nixosModules.home-manager
           {
             home-manager = {
               useGlobalPkgs = true;
               useUserPackages = true;
-              users.yuta = import ./home.nix;
+              users.yuta = import ./users/yuta;
               backupFileExtension = "backup";
             };
           }
